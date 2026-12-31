@@ -1,13 +1,13 @@
 # Changes here will be overwritten by Copier; do not edit manually.
 _commit: '4729266'
-_src_path: gh:rtkelly-labs/foundations
+_src_path: gh:umbound/foundations
 coverage_floor: 80
 dotnet_sdk_version: 10.0.100
-foundations_sha: 472926686c0fa85c508d09f5d7bde50c9fff29c4
+foundations_sha: f7957050f3b30b69d7d1b5b17f20af78f0e07782
 is_packable: true
 paket_version: 12.0.0
 project_name: matchmark
-repo_owner: rtkelly-labs
+repo_owner: umbound
 solution_format: slnx
 solution_name: Matchmark
 solution_scaffold: false

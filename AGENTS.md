@@ -57,7 +57,7 @@ parallel, so a file, port or static a test uses is its own class's.
 |:--|:--|:--|
 | Everything | `dotnet test --solution Matchmark.slnx -c Release` | Specs 830 (65 skipped), Testing 161 (1 skipped), Generator 291 (2 skipped), Sample 121 |
 | The readers | `dotnet test --project Matchmark.Specs.Tests -c Release` | Matchmark's own AsyncAPI, Arazzo and Overlay readers against everything vendored in `specs/`: fixtures, official schemas, compliant sets, examples, and mutations compared with the official schemas |
-| Large specs | `mkdir -p temp && curl -fsSLo temp/git-restore.cs https://raw.githubusercontent.com/rtkelly-labs/foundations/472926686c0fa85c508d09f5d7bde50c9fff29c4/dotnet/scripts/git-restore.cs && dotnet run temp/git-restore.cs -- --manifest git-pins.json`, then `MATCHMARK_LARGE_SPECS=1 dotnet test --project Matchmark.Generator.Tests -c Release --filter-class '*.LargeSpecTests'` and `MATCHMARK_LARGE_SPECS=1 dotnet test --project Matchmark.Testing.Tests -c Release --filter-method '*on_a_large_spec*'` | GitHub's and Stripe's specs. **Not covered by `dotnet test`, which skips them (one skip each in Generator and Testing):** they are about 430 MB on disk, so they are downloaded at the commits `git-pins.json` pins, not committed. They must compile with 0 errors; the share generated (98.7%, 99.8%) should only rise, and an independent validator must agree on their schemas (`OracleTests`). About ten minutes. CI (`large-specs.yml`) runs them on `main` and on pull requests that change the pins or the tests, not as a required check |
+| Large specs | `mkdir -p temp && curl -fsSLo temp/git-restore.cs https://raw.githubusercontent.com/umbound/foundations/472926686c0fa85c508d09f5d7bde50c9fff29c4/dotnet/scripts/git-restore.cs && dotnet run temp/git-restore.cs -- --manifest git-pins.json`, then `MATCHMARK_LARGE_SPECS=1 dotnet test --project Matchmark.Generator.Tests -c Release --filter-class '*.LargeSpecTests'` and `MATCHMARK_LARGE_SPECS=1 dotnet test --project Matchmark.Testing.Tests -c Release --filter-method '*on_a_large_spec*'` | GitHub's and Stripe's specs. **Not covered by `dotnet test`, which skips them (one skip each in Generator and Testing):** they are about 430 MB on disk, so they are downloaded at the commits `git-pins.json` pins, not committed. They must compile with 0 errors; the share generated (98.7%, 99.8%) should only rise, and an independent validator must agree on their schemas (`OracleTests`). About ten minutes. CI (`large-specs.yml`) runs them on `main` and on pull requests that change the pins or the tests, not as a required check |
 | The specifications' examples | part of `dotnet test` (`OfficialExamplesTests`) | Vendored in `specs/` at pinned commits; 57 of 57 |
 | Benchmarks | `dotnet run -c Release --project Matchmark.Benchmarks -- --filter '*'` (add `--job short` for a quick look) | BenchmarkDotNet over reading, normalising, the parse step, a whole generator run, the suite, samples and violations; GitHub and Stripe join when fetched. A performance claim cites these, run before and after ([testing.md](docs/reference/testing.md#benchmarks)) |
 | On a broker | `docker run -d --network host nats:2.10`, then `MATCHMARK_NATS_URL=nats://127.0.0.1:4222 dotnet test --project Matchmark.Generator.Tests -c Release --filter-class '*.MessagingTests'` | The generated AsyncAPI producer and consumer on NATS; CI runs a NATS service container |
@@ -108,13 +108,13 @@ These need access or decisions this repository can't give:
 
 ## Its own repository
 
-Matchmark lives at [rtkelly-labs/matchmark](https://github.com/rtkelly-labs/matchmark), extracted from Resultful with its
+Matchmark lives at [umbound/matchmark](https://github.com/umbound/matchmark), extracted from Resultful with its
 history (its earlier folders were `prototypes/openapi` and `prototypes/symbolon`). Nothing in it refers to files
 outside it:
 
 - **Build settings.** `Directory.Build.props` holds every setting: warnings as errors and the analysis level. `paket.dependencies`
   and `paket.lock` hold every version, and pin the shared build files in
-  [foundations](https://github.com/rtkelly-labs/foundations), which `Directory.Build.targets` imports. A project names its
+  [foundations](https://github.com/umbound/foundations), which `Directory.Build.targets` imports. A project names its
   packages in its `paket.references`.
 - **SDK, style and licence.** `global.json` pins the SDK (10.0.100, rolling forward to the latest feature band),
   `.editorconfig` sets the style, and `LICENSE` is MIT.
