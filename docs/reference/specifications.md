@@ -35,7 +35,7 @@ examples, in a [support matrix](support-matrix.md) generated from the tests.
 
 ## Libraries
 
-Standard libraries where they're sufficient; an [Oxbow](https://github.com/rtkelly-labs/oxbow) fork where one falls
+Standard libraries where they're sufficient; an [Oxbow](https://github.com/umbound/oxbow) fork where one falls
 short of the model's version (Q28). A fork is upstream plus a short stack of recorded changes, each written so upstream
 could take it and dropped once upstream releases it (Q33).
 

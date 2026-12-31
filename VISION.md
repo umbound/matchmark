@@ -206,7 +206,7 @@ them.
   down where nothing is lost and reporting anything that is, as ASP.NET Core does when it writes `QUERY` into 3.1
   documents as `x-oai-additionalOperations`.
 - **Standard libraries first.** Where a library falls short of the model's version, it is forked with
-  [Oxbow](https://github.com/rtkelly-labs/oxbow): upstream plus a short stack of recorded changes, each written so
+  [Oxbow](https://github.com/umbound/oxbow): upstream plus a short stack of recorded changes, each written so
   upstream could take it and dropped once upstream does. If a BinkyLabs library proves insufficient, Matchmark gets a
   reader of its own for that format instead. Matchmark's current readers are retired only when their replacement passes
   the same tests.
@@ -264,7 +264,7 @@ flowchart LR
 
 **1. Own home.**
 - ✓ Matchmark moves to its own repository, with its history:
-  [rtkelly-labs/matchmark](https://github.com/rtkelly-labs/matchmark).
+  [umbound/matchmark](https://github.com/umbound/matchmark).
 - ✓ Generated contracts use plain unions by default; Resultful and OneOf are an opt-in adapter
   (`MatchmarkOutcomes="Resultful"`).
 

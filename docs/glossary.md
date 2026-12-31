@@ -17,7 +17,7 @@
 | **The model** | The semantic model every output is generated from (roadmap step 2, [the model](reference/model.md)). |
 | **Outcome** | A documented status (or range) of an operation, with its body. Each is a case of the operation's union. |
 | **Outcome coverage** | The share of documented outcomes a test suite reached. |
-| **Oxbow** | The tool that keeps a fork as upstream plus a short stack of recorded changes ([rtkelly-labs/oxbow](https://github.com/rtkelly-labs/oxbow)). |
+| **Oxbow** | The tool that keeps a fork as upstream plus a short stack of recorded changes ([umbound/oxbow](https://github.com/umbound/oxbow)). |
 | **Owned code** | Code a team keeps and edits: scaffolded handlers, a twin's behaviour. The opposite of generated code. |
 | **Part** | A slice of what the generator writes: `Contract`, `Server`, `FakeServer`, `Regression`, `Verify` ([build settings](reference/build.md)). |
 | **Pathway** | An Arazzo workflow a provider publishes as a journey its consumers must support. |

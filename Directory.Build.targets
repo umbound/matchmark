@@ -5,7 +5,7 @@
   </PropertyGroup>
   <!-- foundations' settings for Paket's package references, and NuGet's own pack in place of Paket's. `dotnet paket
        restore` fetches the file, so it runs before anything evaluates a project. -->
-  <Import Project="$(MSBuildThisFileDirectory)paket-files/build/github.com/rtkelly-labs/foundations/dotnet/Common.targets" />
+  <Import Project="$(MSBuildThisFileDirectory)paket-files/build/github.com/umbound/foundations/dotnet/Common.targets" />
 
   <!-- Paket makes every package a project reaches a direct PackageReference, and each would become a dependency of the
        package it ships. A packed library keeps only those its paket.references names; NuGet finds the rest from them, at

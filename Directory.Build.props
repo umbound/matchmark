@@ -14,8 +14,8 @@
   </PropertyGroup>
 
   <PropertyGroup>
-    <PackageProjectUrl>https://github.com/rtkelly-labs/matchmark</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/rtkelly-labs/matchmark.git</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/umbound/matchmark</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/umbound/matchmark.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>

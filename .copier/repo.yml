@@ -1,10 +1,10 @@
 # Changes here will be overwritten by Copier; do not edit manually.
 _commit: '4729266'
-_src_path: gh:rtkelly-labs/foundations
+_src_path: gh:umbound/foundations
 ci_workflow: false
-foundations_sha: 472926686c0fa85c508d09f5d7bde50c9fff29c4
+foundations_sha: f7957050f3b30b69d7d1b5b17f20af78f0e07782
 guardrails_mode: report
 project_name: matchmark
-repo_owner: rtkelly-labs
+repo_owner: umbound
 stack: dotnet
 template: repo

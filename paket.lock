@@ -887,8 +887,8 @@ NUGET
 GROUP Build
 
 GIT
-  remote: https://github.com/rtkelly-labs/foundations.git
-     (472926686c0fa85c508d09f5d7bde50c9fff29c4)
+  remote: https://github.com/umbound/foundations.git
+     (f7957050f3b30b69d7d1b5b17f20af78f0e07782)
 GROUP Generator
 STORAGE: NONE
 STRATEGY: MIN
